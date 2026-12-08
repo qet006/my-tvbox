@@ -105,13 +105,13 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "type": 3,
    "searchable": 1,
-   "total": 120336,
+   "total": 120386,
    "score": 100.0,
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-08",
    "fail_streak": 0,
-   "last_update_at": "2026-12-08 15:28:02",
+   "last_update_at": "2026-12-09 02:48:02",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id"
   },
   {
@@ -120,31 +120,15 @@
    "api": "https://360zy.com/api.php/provide/vod/",
    "type": 3,
    "searchable": 1,
-   "total": 76694,
+   "total": 76700,
    "score": 75.0,
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-08",
    "fail_streak": 0,
-   "last_update_at": "2026-12-08 13:55:10",
+   "last_update_at": "2026-12-08 23:57:41",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id",
    "last_fail": "2026-11-17"
-  },
-  {
-   "key": "cxkjg",
-   "name": "创享资源",
-   "api": "https://ys.cxkjg.cn/api/provide/vod/",
-   "type": 3,
-   "searchable": 1,
-   "total": 286172,
-   "score": 0,
-   "status": "active",
-   "added": "2026-10-22",
-   "last_ok": "2026-12-07",
-   "fail_streak": 2,
-   "last_update_at": "2026-12-07 11:20:55",
-   "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id",
-   "last_fail": "2026-12-08"
   },
   {
    "key": "apiyhzy",
@@ -169,13 +153,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 67980,
+   "total": 67981,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-08",
    "fail_streak": 0,
-   "last_update_at": "2026-12-08 15:17:17"
+   "last_update_at": "2026-12-08 15:24:50"
   },
   {
    "key": "rycjapi",
@@ -184,13 +168,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 91707,
+   "total": 91716,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-08",
    "fail_streak": 0,
-   "last_update_at": "2026-12-08 15:34:34",
+   "last_update_at": "2026-12-09 01:40:31",
    "last_fail": "2026-10-31"
   },
   {
@@ -200,13 +184,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 119764,
+   "total": 119808,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-08",
    "fail_streak": 0,
-   "last_update_at": "2026-12-08 15:36:03"
+   "last_update_at": "2026-12-09 01:32:03"
   },
   {
    "key": "xinlang",
@@ -258,6 +242,23 @@
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id",
    "last_fail": "2026-11-20",
    "retired_at": "2026-11-20"
+  },
+  {
+   "key": "cxkjg",
+   "name": "创享资源",
+   "api": "https://ys.cxkjg.cn/api/provide/vod/",
+   "type": 3,
+   "searchable": 1,
+   "total": 286172,
+   "score": 0,
+   "status": "retired",
+   "added": "2026-10-22",
+   "last_ok": "2026-12-07",
+   "fail_streak": 3,
+   "last_update_at": "2026-12-07 11:20:55",
+   "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id",
+   "last_fail": "2026-12-08",
+   "retired_at": "2026-12-08"
   },
   {
    "key": "jszyapi",
@@ -451,13 +452,13 @@
   }
  ],
  "stats": {
-  "active": 7,
-  "retired": 19,
+  "active": 6,
+  "retired": 20,
   "last_run": "2026-12-08",
   "last_changed": {
    "ok": 6,
-   "degraded": 1,
-   "retired": 0,
+   "degraded": 0,
+   "retired": 1,
    "revived": 0
   }
  },
