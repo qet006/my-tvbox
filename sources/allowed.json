@@ -105,13 +105,13 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "type": 3,
    "searchable": 1,
-   "total": 120571,
+   "total": 120644,
    "score": 100.0,
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-11",
    "fail_streak": 0,
-   "last_update_at": "2026-12-11 09:56:02",
+   "last_update_at": "2026-12-11 17:16:02",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id"
   },
   {
@@ -120,13 +120,13 @@
    "api": "https://360zy.com/api.php/provide/vod/",
    "type": 3,
    "searchable": 1,
-   "total": 76849,
+   "total": 76903,
    "score": 50.0,
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-11",
    "fail_streak": 0,
-   "last_update_at": "2026-12-11 09:30:42",
+   "last_update_at": "2026-12-11 19:05:32",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id",
    "last_fail": "2026-12-10"
   },
@@ -137,13 +137,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 106427,
+   "total": 106473,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-11",
    "fail_streak": 0,
-   "last_update_at": "2026-12-10 13:00:14",
+   "last_update_at": "2026-12-11 13:00:13",
    "last_fail": "2026-11-02"
   },
   {
@@ -153,13 +153,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 68005,
+   "total": 68008,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-11",
    "fail_streak": 0,
-   "last_update_at": "2026-12-10 17:01:30"
+   "last_update_at": "2026-12-11 18:47:41"
   },
   {
    "key": "rycjapi",
@@ -168,13 +168,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 91922,
+   "total": 91955,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-11",
    "fail_streak": 0,
-   "last_update_at": "2026-12-11 11:11:58",
+   "last_update_at": "2026-12-11 19:01:44",
    "last_fail": "2026-10-31"
   },
   {
@@ -184,13 +184,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 120003,
+   "total": 120074,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-11",
    "fail_streak": 0,
-   "last_update_at": "2026-12-11 11:20:03"
+   "last_update_at": "2026-12-11 19:24:03"
   },
   {
    "key": "xinlang",
