@@ -105,13 +105,13 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "type": 3,
    "searchable": 1,
-   "total": 120845,
+   "total": 120889,
    "score": 100.0,
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-14",
    "fail_streak": 0,
-   "last_update_at": "2026-12-14 08:16:02",
+   "last_update_at": "2026-12-14 16:46:03",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id"
   },
   {
@@ -121,13 +121,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 106561,
+   "total": 106581,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-14",
    "fail_streak": 0,
-   "last_update_at": "2026-12-13 13:01:00",
+   "last_update_at": "2026-12-14 13:00:11",
    "last_fail": "2026-11-02"
   },
   {
@@ -137,13 +137,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 68033,
+   "total": 68039,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-14",
    "fail_streak": 0,
-   "last_update_at": "2026-12-14 00:12:19"
+   "last_update_at": "2026-12-14 15:39:31"
   },
   {
    "key": "rycjapi",
@@ -152,13 +152,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 92128,
+   "total": 92193,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-14",
    "fail_streak": 0,
-   "last_update_at": "2026-12-14 02:45:50",
+   "last_update_at": "2026-12-14 17:46:25",
    "last_fail": "2026-10-31"
   },
   {
@@ -168,13 +168,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 120266,
+   "total": 120310,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-14",
    "fail_streak": 0,
-   "last_update_at": "2026-12-14 08:16:08"
+   "last_update_at": "2026-12-14 17:56:03"
   },
   {
    "key": "xinlang",
@@ -459,7 +459,7 @@
   "last_changed": {
    "ok": 5,
    "degraded": 0,
-   "retired": 1,
+   "retired": 0,
    "revived": 0
   }
  },
