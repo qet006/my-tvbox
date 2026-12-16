@@ -1,18 +1,19 @@
 # my-tvbox 真活直播源
 # 全部频道经深度验活：m3u8 → 子列表 → 拉真实分片 → 校验 TS/fMP4
-# 候选 2339 条地址，真活 295 条
+# 候选 2339 条地址，真活 264 条
 
 央视频道,#genre#
+CCTV1,http://74.91.26.218:82/live/cctv1hd.m3u8
 CCTV1,https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 CCTV10,https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
 CCTV12,http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV12,http://74.91.26.218:82/live/cctv12hd.m3u8
 CCTV13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 CCTV13,http://120.76.248.139/live/bfgd/4200000067.m3u8
 CCTV3,http://74.91.26.218:82/live/cctv3hd.m3u8
 CCTV4 America,https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 CCTV4 Europe,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 CCTV5,http://120.76.248.139/live/bfgd/4200000246.m3u8
-CCTV8,http://gmxw.7766.org:808/hls/96/index.m3u8
 CCTV8,http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9,http://74.91.26.218:82/live/cctv9hd.m3u8
 CETV-1,http://120.76.248.139/live/bfgd/4200000135.m3u8
@@ -58,7 +59,6 @@ Zhejiang TV International,https://ali-m-l.cztv.com/channels/lantian/channel10/10
 
 电影频道,#genre#
 东阳影视生活,http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
-南宁影视娱乐,http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 哈尔滨影视,http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
 浙江教科影视,https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 浙江教科影视,http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8
