@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T14:03:00Z",
+ "updated": "2026-12-16T20:02:02Z",
  "counts": {
-  "active": 8,
+  "active": 5,
   "searchable": 5,
-  "sites_standard": 8,
-  "sites_pc": 8,
+  "sites_standard": 5,
+  "sites_pc": 5,
   "lives": 1
  },
  "sources": [
@@ -14,7 +14,7 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 121056,
+   "total": 121104,
    "last_ok": "2026-12-16",
    "fail_streak": 0
   },
@@ -34,7 +34,7 @@
    "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 68061,
+   "total": 68065,
    "last_ok": "2026-12-16",
    "fail_streak": 0
   },
@@ -44,7 +44,7 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "score": 0,
    "searchable": 1,
-   "total": 92343,
+   "total": 92346,
    "last_ok": "2026-12-16",
    "fail_streak": 0
   },
@@ -54,39 +54,9 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 120477,
+   "total": 120525,
    "last_ok": "2026-12-16",
    "fail_streak": 0
-  },
-  {
-   "key": "suonia",
-   "name": "索尼资源",
-   "api": "https://suoniapi.com/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 0,
-   "total": 147178,
-   "last_ok": "2026-12-15",
-   "fail_streak": 2
-  },
-  {
-   "key": "sdzy",
-   "name": "闪电资源",
-   "api": "http://sdzyapi.com/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 0,
-   "total": 124475,
-   "last_ok": "2026-12-15",
-   "fail_streak": 2
-  },
-  {
-   "key": "wujinapi",
-   "name": "无尽资源",
-   "api": "https://api.wujinapi.net/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 0,
-   "total": 123130,
-   "last_ok": "2026-12-15",
-   "fail_streak": 2
   }
  ]
 }
