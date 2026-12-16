@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:47:41Z",
+ "updated": "2026-12-16T04:50:35Z",
  "counts": {
   "active": 8,
   "searchable": 5,
@@ -14,8 +14,8 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 121006,
-   "last_ok": "2026-12-15",
+   "total": 121014,
+   "last_ok": "2026-12-16",
    "fail_streak": 0
   },
   {
@@ -24,8 +24,8 @@
    "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
    "score": 0,
    "searchable": 1,
-   "total": 106626,
-   "last_ok": "2026-12-15",
+   "total": 106628,
+   "last_ok": "2026-12-16",
    "fail_streak": 0
   },
   {
@@ -34,8 +34,8 @@
    "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 68054,
-   "last_ok": "2026-12-15",
+   "total": 68057,
+   "last_ok": "2026-12-16",
    "fail_streak": 0
   },
   {
@@ -44,8 +44,8 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "score": 0,
    "searchable": 1,
-   "total": 92279,
-   "last_ok": "2026-12-15",
+   "total": 92318,
+   "last_ok": "2026-12-16",
    "fail_streak": 0
   },
   {
@@ -54,39 +54,39 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 120428,
-   "last_ok": "2026-12-15",
+   "total": 120465,
+   "last_ok": "2026-12-16",
    "fail_streak": 0
   },
   {
    "key": "suonia",
    "name": "索尼资源",
    "api": "https://suoniapi.com/api.php/provide/vod/",
-   "score": 35.0,
+   "score": 10.0,
    "searchable": 0,
    "total": 147178,
    "last_ok": "2026-12-15",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   {
    "key": "sdzy",
    "name": "闪电资源",
    "api": "http://sdzyapi.com/api.php/provide/vod/",
-   "score": 35.0,
+   "score": 10.0,
    "searchable": 0,
    "total": 124475,
    "last_ok": "2026-12-15",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   {
    "key": "wujinapi",
    "name": "无尽资源",
    "api": "https://api.wujinapi.net/api.php/provide/vod/",
-   "score": 30.0,
+   "score": 5.0,
    "searchable": 0,
    "total": 123130,
    "last_ok": "2026-12-15",
-   "fail_streak": 0
+   "fail_streak": 1
   }
  ]
 }
