@@ -105,13 +105,13 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "type": 3,
    "searchable": 1,
-   "total": 121104,
+   "total": 121187,
    "score": 100.0,
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-17",
    "fail_streak": 0,
-   "last_update_at": "2026-12-17 01:44:02",
+   "last_update_at": "2026-12-17 23:28:03",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id"
   },
   {
@@ -121,13 +121,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 106645,
+   "total": 106716,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-17",
    "fail_streak": 0,
-   "last_update_at": "2026-12-16 13:00:11",
+   "last_update_at": "2026-12-17 13:00:13",
    "last_fail": "2026-11-02"
   },
   {
@@ -137,13 +137,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 68065,
+   "total": 68081,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-17",
    "fail_streak": 0,
-   "last_update_at": "2026-12-17 00:30:25"
+   "last_update_at": "2026-12-17 23:21:16"
   },
   {
    "key": "rycjapi",
@@ -152,13 +152,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 92366,
+   "total": 92436,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-17",
    "fail_streak": 0,
-   "last_update_at": "2026-12-17 09:49:54",
+   "last_update_at": "2026-12-18 00:16:16",
    "last_fail": "2026-10-31"
   },
   {
@@ -168,13 +168,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 120525,
+   "total": 120611,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-17",
    "fail_streak": 0,
-   "last_update_at": "2026-12-17 10:12:04"
+   "last_update_at": "2026-12-18 00:24:03"
   },
   {
    "key": "xinlang",
