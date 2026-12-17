@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:02:02Z",
+ "updated": "2026-12-17T02:22:27Z",
  "counts": {
   "active": 5,
   "searchable": 5,
@@ -15,7 +15,7 @@
    "score": 100.0,
    "searchable": 1,
    "total": 121104,
-   "last_ok": "2026-12-16",
+   "last_ok": "2026-12-17",
    "fail_streak": 0
   },
   {
@@ -25,7 +25,7 @@
    "score": 0,
    "searchable": 1,
    "total": 106645,
-   "last_ok": "2026-12-16",
+   "last_ok": "2026-12-17",
    "fail_streak": 0
   },
   {
@@ -35,7 +35,7 @@
    "score": null,
    "searchable": 1,
    "total": 68065,
-   "last_ok": "2026-12-16",
+   "last_ok": "2026-12-17",
    "fail_streak": 0
   },
   {
@@ -44,8 +44,8 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "score": 0,
    "searchable": 1,
-   "total": 92346,
-   "last_ok": "2026-12-16",
+   "total": 92366,
+   "last_ok": "2026-12-17",
    "fail_streak": 0
   },
   {
@@ -55,7 +55,7 @@
    "score": null,
    "searchable": 1,
    "total": 120525,
-   "last_ok": "2026-12-16",
+   "last_ok": "2026-12-17",
    "fail_streak": 0
   }
  ]
