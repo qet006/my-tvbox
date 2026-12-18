@@ -105,13 +105,13 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "type": 3,
    "searchable": 1,
-   "total": 121190,
+   "total": 121275,
    "score": 100.0,
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-18",
    "fail_streak": 0,
-   "last_update_at": "2026-12-18 01:16:02",
+   "last_update_at": "2026-12-18 23:34:02",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id"
   },
   {
@@ -121,13 +121,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 106716,
+   "total": 106746,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-18",
    "fail_streak": 0,
-   "last_update_at": "2026-12-17 13:00:13",
+   "last_update_at": "2026-12-18 12:00:51",
    "last_fail": "2026-11-02"
   },
   {
@@ -138,12 +138,13 @@
    "searchable": 1,
    "categories": [],
    "total": 68081,
-   "score": null,
+   "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-18",
-   "fail_streak": 0,
-   "last_update_at": "2026-12-18 00:39:10"
+   "fail_streak": 1,
+   "last_update_at": "2026-12-18 00:39:10",
+   "last_fail": "2026-12-18"
   },
   {
    "key": "rycjapi",
@@ -152,13 +153,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 92438,
+   "total": 92520,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-18",
    "fail_streak": 0,
-   "last_update_at": "2026-12-18 01:08:39",
+   "last_update_at": "2026-12-19 00:11:15",
    "last_fail": "2026-10-31"
   },
   {
@@ -168,13 +169,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 120611,
+   "total": 120696,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-18",
    "fail_streak": 0,
-   "last_update_at": "2026-12-18 03:52:03"
+   "last_update_at": "2026-12-18 23:40:04"
   },
   {
    "key": "xinlang",
@@ -460,8 +461,8 @@
   "retired": 21,
   "last_run": "2026-12-18",
   "last_changed": {
-   "ok": 5,
-   "degraded": 0,
+   "ok": 4,
+   "degraded": 1,
    "retired": 0,
    "revived": 0
   }
