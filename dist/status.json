@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:38:27Z",
+ "updated": "2026-12-23T02:18:08Z",
  "counts": {
   "active": 5,
   "searchable": 5,
@@ -15,7 +15,7 @@
    "score": 100.0,
    "searchable": 1,
    "total": 121630,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "fail_streak": 0
   },
   {
@@ -25,7 +25,7 @@
    "score": 0,
    "searchable": 1,
    "total": 106914,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "fail_streak": 0
   },
   {
@@ -36,7 +36,7 @@
    "searchable": 1,
    "total": 68143,
    "last_ok": "2026-12-22",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   {
    "key": "rycjapi",
@@ -45,7 +45,7 @@
    "score": 0,
    "searchable": 1,
    "total": 92760,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "fail_streak": 0
   },
   {
@@ -55,7 +55,7 @@
    "score": null,
    "searchable": 1,
    "total": 121052,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "fail_streak": 0
   }
  ]
