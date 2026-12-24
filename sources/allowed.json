@@ -105,13 +105,13 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "type": 3,
    "searchable": 1,
-   "total": 121711,
+   "total": 121806,
    "score": 100.0,
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-24",
    "fail_streak": 0,
-   "last_update_at": "2026-12-24 04:22:02",
+   "last_update_at": "2026-12-25 00:20:02",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id"
   },
   {
@@ -121,13 +121,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 106931,
+   "total": 106981,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-24",
    "fail_streak": 0,
-   "last_update_at": "2026-12-23 13:00:15",
+   "last_update_at": "2026-12-24 13:00:24",
    "last_fail": "2026-11-02"
   },
   {
@@ -137,13 +137,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 92842,
+   "total": 92915,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-24",
    "fail_streak": 0,
-   "last_update_at": "2026-12-24 10:24:16",
+   "last_update_at": "2026-12-25 01:09:14",
    "last_fail": "2026-10-31"
   },
   {
@@ -153,13 +153,31 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 121133,
+   "total": 121230,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-24",
    "fail_streak": 0,
-   "last_update_at": "2026-12-24 10:20:03"
+   "last_update_at": "2026-12-25 00:44:03"
+  },
+  {
+   "key": "apibdzy",
+   "name": "百度资源",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "type": 3,
+   "searchable": 1,
+   "total": 49396,
+   "score": 0,
+   "status": "active",
+   "added": "2026-10-22",
+   "last_ok": "2026-12-24",
+   "fail_streak": 0,
+   "last_update_at": "2026-10-22 16:34:42",
+   "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id",
+   "last_fail": "2026-11-24",
+   "retired_at": "2026-11-24",
+   "revived_at": "2026-12-24"
   },
   {
    "key": "lzizy",
@@ -172,10 +190,10 @@
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-24",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_update_at": "2026-10-22 16:24:12",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id",
-   "last_fail": "2026-11-24",
+   "last_fail": "2026-12-24",
    "retired_at": "2026-11-24",
    "revived_at": "2026-12-24"
   },
@@ -318,24 +336,6 @@
    "revived_at": "2026-11-22"
   },
   {
-   "key": "apibdzy",
-   "name": "百度资源",
-   "api": "https://api.apibdzy.com/api.php/provide/vod/",
-   "type": 3,
-   "searchable": 1,
-   "total": 49396,
-   "score": 0,
-   "status": "retired",
-   "added": "2026-10-22",
-   "last_ok": "2026-11-22",
-   "fail_streak": 3,
-   "last_update_at": "2026-10-22 16:34:42",
-   "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id",
-   "last_fail": "2026-11-24",
-   "retired_at": "2026-11-24",
-   "revived_at": "2026-11-22"
-  },
-  {
    "key": "ffzyapi",
    "name": "非凡备用",
    "api": "https://api.ffzyapi.com/api.php/provide/vod",
@@ -458,13 +458,13 @@
   }
  ],
  "stats": {
-  "active": 5,
-  "retired": 21,
+  "active": 6,
+  "retired": 20,
   "last_run": "2026-12-24",
   "last_changed": {
    "ok": 4,
-   "degraded": 0,
-   "retired": 1,
+   "degraded": 1,
+   "retired": 0,
    "revived": 1
   }
  },

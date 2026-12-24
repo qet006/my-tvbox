@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T09:57:14Z",
+ "updated": "2026-12-24T17:21:02Z",
  "counts": {
-  "active": 5,
-  "searchable": 4,
-  "sites_standard": 5,
-  "sites_pc": 5,
+  "active": 6,
+  "searchable": 5,
+  "sites_standard": 6,
+  "sites_pc": 6,
   "lives": 1
  },
  "sources": [
@@ -14,7 +14,7 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 121711,
+   "total": 121806,
    "last_ok": "2026-12-24",
    "fail_streak": 0
   },
@@ -24,7 +24,7 @@
    "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
    "score": 0,
    "searchable": 1,
-   "total": 106931,
+   "total": 106981,
    "last_ok": "2026-12-24",
    "fail_streak": 0
   },
@@ -34,7 +34,7 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "score": 0,
    "searchable": 1,
-   "total": 92842,
+   "total": 92915,
    "last_ok": "2026-12-24",
    "fail_streak": 0
   },
@@ -44,7 +44,17 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 121133,
+   "total": 121230,
+   "last_ok": "2026-12-24",
+   "fail_streak": 0
+  },
+  {
+   "key": "apibdzy",
+   "name": "百度资源",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "score": 0,
+   "searchable": 1,
+   "total": 49396,
    "last_ok": "2026-12-24",
    "fail_streak": 0
   },
@@ -56,7 +66,7 @@
    "searchable": 0,
    "total": 160401,
    "last_ok": "2026-12-24",
-   "fail_streak": 0
+   "fail_streak": 1
   }
  ]
 }
