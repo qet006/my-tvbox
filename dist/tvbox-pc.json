@@ -21,15 +21,6 @@
    "filterable": 1
   },
   {
-   "key": "ikunzyapi",
-   "name": "ikunzyapi",
-   "type": 3,
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "rycjapi",
    "name": "rycjapi",
    "type": 3,
@@ -45,6 +36,15 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "lzizy",
+   "name": "量子备用",
+   "type": 3,
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
    "filterable": 1
   }
  ],

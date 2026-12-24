@@ -18,13 +18,6 @@
    "searchable": 1
   },
   {
-   "key": "ikunzyapi",
-   "name": "ikunzyapi",
-   "type": "cms",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "searchable": 1
-  },
-  {
    "key": "rycjapi",
    "name": "rycjapi",
    "type": "cms",
@@ -37,6 +30,13 @@
    "type": "cms",
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "searchable": 1
+  },
+  {
+   "key": "lzizy",
+   "name": "量子备用",
+   "type": "cms",
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "searchable": 0
   }
  ],
  "lives": [

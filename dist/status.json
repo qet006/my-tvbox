@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T17:19:48Z",
+ "updated": "2026-12-24T02:34:11Z",
  "counts": {
   "active": 5,
-  "searchable": 5,
+  "searchable": 4,
   "sites_standard": 5,
   "sites_pc": 5,
   "lives": 1
@@ -14,8 +14,8 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 121710,
-   "last_ok": "2026-12-23",
+   "total": 121711,
+   "last_ok": "2026-12-24",
    "fail_streak": 0
   },
   {
@@ -25,18 +25,8 @@
    "score": 0,
    "searchable": 1,
    "total": 106931,
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "fail_streak": 0
-  },
-  {
-   "key": "ikunzyapi",
-   "name": "ikunzyapi",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 1,
-   "total": 68143,
-   "last_ok": "2026-12-22",
-   "fail_streak": 2
   },
   {
    "key": "rycjapi",
@@ -45,7 +35,7 @@
    "score": 0,
    "searchable": 1,
    "total": 92842,
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "fail_streak": 0
   },
   {
@@ -55,7 +45,17 @@
    "score": null,
    "searchable": 1,
    "total": 121133,
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
+   "fail_streak": 0
+  },
+  {
+   "key": "lzizy",
+   "name": "量子备用",
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "score": 0,
+   "searchable": 0,
+   "total": 160401,
+   "last_ok": "2026-12-24",
    "fail_streak": 0
   }
  ]
