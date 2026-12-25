@@ -39,6 +39,13 @@
    "searchable": 1
   },
   {
+   "key": "bfzy",
+   "name": "暴风资源",
+   "type": "cms",
+   "api": "https://bfzyapi.com/api.php/provide/vod/",
+   "searchable": 1
+  },
+  {
    "key": "lzizy",
    "name": "量子备用",
    "type": "cms",
