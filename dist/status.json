@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T09:32:40Z",
+ "updated": "2026-12-26T16:24:23Z",
  "counts": {
-  "active": 7,
-  "searchable": 6,
-  "sites_standard": 7,
-  "sites_pc": 7,
+  "active": 4,
+  "searchable": 4,
+  "sites_standard": 4,
+  "sites_pc": 4,
   "lives": 1
  },
  "sources": [
@@ -14,7 +14,7 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 121907,
+   "total": 121989,
    "last_ok": "2026-12-26",
    "fail_streak": 0
   },
@@ -34,7 +34,7 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "score": 0,
    "searchable": 1,
-   "total": 93009,
+   "total": 93133,
    "last_ok": "2026-12-26",
    "fail_streak": 0
   },
@@ -44,39 +44,9 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 121333,
+   "total": 121411,
    "last_ok": "2026-12-26",
    "fail_streak": 0
-  },
-  {
-   "key": "apibdzy",
-   "name": "百度资源",
-   "api": "https://api.apibdzy.com/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 1,
-   "total": 50236,
-   "last_ok": "2026-12-25",
-   "fail_streak": 2
-  },
-  {
-   "key": "bfzy",
-   "name": "暴风资源",
-   "api": "https://bfzyapi.com/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 1,
-   "total": 166007,
-   "last_ok": "2026-12-25",
-   "fail_streak": 2
-  },
-  {
-   "key": "lzizy",
-   "name": "量子备用",
-   "api": "https://lzizy1.com/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 0,
-   "total": 169946,
-   "last_ok": "2026-12-25",
-   "fail_streak": 2
   }
  ]
 }
