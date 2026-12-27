@@ -105,13 +105,13 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "type": 3,
    "searchable": 1,
-   "total": 121992,
+   "total": 122055,
    "score": 100.0,
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-27",
    "fail_streak": 0,
-   "last_update_at": "2026-12-27 02:28:02",
+   "last_update_at": "2026-12-27 20:58:02",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id"
   },
   {
@@ -121,13 +121,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 106981,
+   "total": 107028,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-27",
    "fail_streak": 0,
-   "last_update_at": "2026-12-24 13:00:24",
+   "last_update_at": "2026-12-27 13:00:06",
    "last_fail": "2026-11-02"
   },
   {
@@ -137,13 +137,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 93135,
+   "total": 93202,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-27",
    "fail_streak": 0,
-   "last_update_at": "2026-12-27 08:58:56",
+   "last_update_at": "2026-12-28 00:18:02",
    "last_fail": "2026-10-31"
   },
   {
@@ -153,13 +153,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 121414,
+   "total": 121477,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-27",
    "fail_streak": 0,
-   "last_update_at": "2026-12-27 02:28:03"
+   "last_update_at": "2026-12-27 23:52:06"
   },
   {
    "key": "xinlang",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:56:03Z",
+ "updated": "2026-12-27T17:03:16Z",
  "counts": {
   "active": 4,
   "searchable": 4,
@@ -14,7 +14,7 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 121992,
+   "total": 122055,
    "last_ok": "2026-12-27",
    "fail_streak": 0
   },
@@ -24,7 +24,7 @@
    "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
    "score": 0,
    "searchable": 1,
-   "total": 106981,
+   "total": 107028,
    "last_ok": "2026-12-27",
    "fail_streak": 0
   },
@@ -34,7 +34,7 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "score": 0,
    "searchable": 1,
-   "total": 93135,
+   "total": 93202,
    "last_ok": "2026-12-27",
    "fail_streak": 0
   },
@@ -44,7 +44,7 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 121414,
+   "total": 121477,
    "last_ok": "2026-12-27",
    "fail_streak": 0
   }
