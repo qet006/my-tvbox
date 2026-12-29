@@ -11,6 +11,13 @@
    "searchable": 1
   },
   {
+   "key": "huyaapi",
+   "name": "虎牙资源",
+   "type": "cms",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/",
+   "searchable": 1
+  },
+  {
    "key": "apiyhzy",
    "name": "apiyhzy",
    "type": "cms",
