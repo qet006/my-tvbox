@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T10:25:38Z",
+ "updated": "2026-12-30T17:46:22Z",
  "counts": {
-  "active": 6,
-  "searchable": 6,
-  "sites_standard": 6,
-  "sites_pc": 6,
+  "active": 5,
+  "searchable": 5,
+  "sites_standard": 5,
+  "sites_pc": 5,
   "lives": 1
  },
  "sources": [
@@ -16,7 +16,7 @@
    "searchable": 1,
    "total": 160561,
    "last_ok": "2026-12-29",
-   "fail_streak": 1
+   "fail_streak": 2
   },
   {
    "key": "jyzy",
@@ -24,19 +24,9 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 122243,
+   "total": 122315,
    "last_ok": "2026-12-30",
    "fail_streak": 0
-  },
-  {
-   "key": "huyaapi",
-   "name": "虎牙资源",
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/",
-   "score": 0,
-   "searchable": 1,
-   "total": 117609,
-   "last_ok": "2026-12-29",
-   "fail_streak": 2
   },
   {
    "key": "apiyhzy",
@@ -44,7 +34,7 @@
    "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
    "score": 0,
    "searchable": 1,
-   "total": 107121,
+   "total": 107175,
    "last_ok": "2026-12-30",
    "fail_streak": 0
   },
@@ -54,7 +44,7 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "score": 0,
    "searchable": 1,
-   "total": 93363,
+   "total": 93435,
    "last_ok": "2026-12-30",
    "fail_streak": 0
   },
@@ -64,7 +54,7 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 121664,
+   "total": 121736,
    "last_ok": "2026-12-30",
    "fail_streak": 0
   }
