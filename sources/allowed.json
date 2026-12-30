@@ -1,6 +1,6 @@
 {
  "schema": "my-tvbox/sources/1",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "只有通过四级测活（列表/搜索/详情/m3u8首行）的源才会写在这里；由 scripts/discover.py 与 scripts/check_health.py 自动维护",
  "sources": [
   {
@@ -33,12 +33,12 @@
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-29",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_update_at": "2026-10-23 07:36:06",
    "pinned": 2,
    "source_note": "用户指定置顶",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id",
-   "last_fail": "2026-11-27",
+   "last_fail": "2026-12-30",
    "retired_at": "2026-11-27",
    "revived_at": "2026-12-29"
   },
@@ -105,13 +105,13 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "type": 3,
    "searchable": 1,
-   "total": 122242,
+   "total": 122243,
    "score": 100.0,
    "status": "active",
    "added": "2026-10-22",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "fail_streak": 0,
-   "last_update_at": "2026-12-30 00:16:02",
+   "last_update_at": "2026-12-30 04:18:02",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id"
   },
   {
@@ -125,10 +125,10 @@
    "status": "active",
    "added": "2026-10-22",
    "last_ok": "2026-12-29",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_update_at": "2026-11-19 11:09:01",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id",
-   "last_fail": "2026-12-29",
+   "last_fail": "2026-12-30",
    "retired_at": "2026-11-20",
    "revived_at": "2026-12-29"
   },
@@ -143,7 +143,7 @@
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "fail_streak": 0,
    "last_update_at": "2026-12-29 13:00:16",
    "last_fail": "2026-11-02"
@@ -155,13 +155,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 93359,
+   "total": 93363,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "fail_streak": 0,
-   "last_update_at": "2026-12-30 00:12:14",
+   "last_update_at": "2026-12-30 10:34:12",
    "last_fail": "2026-10-31"
   },
   {
@@ -171,13 +171,13 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 121663,
+   "total": 121664,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "fail_streak": 0,
-   "last_update_at": "2026-12-30 00:16:03"
+   "last_update_at": "2026-12-30 10:36:03"
   },
   {
    "key": "xinlang",
@@ -461,12 +461,12 @@
  "stats": {
   "active": 6,
   "retired": 20,
-  "last_run": "2026-12-29",
+  "last_run": "2026-12-30",
   "last_changed": {
    "ok": 4,
-   "degraded": 1,
+   "degraded": 2,
    "retired": 0,
-   "revived": 1
+   "revived": 0
   }
  },
  "desktop_home": [
