@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:46:16Z",
+ "generated": "2027-01-01T18:15:32Z",
  "policy": {
   "drop_groups": [
    "地方频道"
@@ -15,12 +15,12 @@
   "timeout": 8
  },
  "stat": {
-  "candidates": 2343,
-  "prefilter_pass": 686,
-  "alive": 275,
-  "dead": 2068,
+  "candidates": 2341,
+  "prefilter_pass": 691,
+  "alive": 277,
+  "dead": 2064,
   "kinds": {
-   "TS": 274,
+   "TS": 276,
    "raw-TS": 1
   }
  },
@@ -30,8 +30,8 @@
    "url": "https://live.zbds.top/tv/iptv4.txt",
    "ok": true,
    "status": 200,
-   "channels": 395,
-   "ms": 1.5
+   "channels": 392,
+   "ms": 0.36
   },
   {
    "name": "Kimentanm-aptv",
@@ -47,7 +47,7 @@
    "ok": true,
    "status": 200,
    "channels": 188,
-   "ms": 0.77
+   "ms": 0.7
   },
   {
    "name": "Guovin-ipv4",
@@ -55,7 +55,7 @@
    "ok": true,
    "status": 200,
    "channels": 1616,
-   "ms": 0.22
+   "ms": 0.16
   },
   {
    "name": "iptv-org-cn",
@@ -63,11 +63,17 @@
    "ok": true,
    "status": 200,
    "channels": 526,
-   "ms": 0.18
+   "ms": 0.08
   }
  ],
  "channels": {
   "央视频道": {
+   "CCTV8": [
+    "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0"
+   ],
+   "CCTV12": [
+    "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0"
+   ],
    "CCTV13": [
     "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8"
    ],
@@ -76,6 +82,9 @@
    ],
    "CGTN法语": [
     "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8"
+   ],
+   "CCTV4K": [
+    "http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8"
    ]
   },
   "卫视频道": {
@@ -84,9 +93,6 @@
    ],
    "甘肃卫视": [
     "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8"
-   ],
-   "广东卫视": [
-    "http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0"
    ],
    "湖南卫视": [
     "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
@@ -103,18 +109,14 @@
    ],
    "延边卫视": [
     "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
-    "https://srs.iyb983.cn/video/CYS/index.m3u8"
+    "https://srs.iyb983.cn:443/video/CYS/index.m3u8"
    ],
    "浙江卫视": [
     "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-    "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8"
+    "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8"
    ],
    "内蒙古卫视": [
     "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
-   ],
-   "人间卫视": [
-    "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-    "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u"
    ],
    "苏州4K": [
     "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8"
@@ -126,12 +128,12 @@
    ],
    "浙江教科影视": [
     "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
-    "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8"
+    "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8"
    ]
   },
   "数字频道": {
-   "南国都市": [
-    "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de"
+   "四川科教": [
+    "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8"
    ]
   },
   "儿童频道": {
@@ -141,9 +143,6 @@
    ],
    "福州少儿": [
     "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8"
-   ],
-   "韩国EBS少儿": [
-    "http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8"
    ]
   },
   "纪录频道": {
@@ -151,19 +150,14 @@
     "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8"
    ],
    "之江纪录": [
-    "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
-    "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
+    "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+    "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
    ],
    "奎屯汉语": [
     "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd"
    ],
    "江津新闻": [
     "http://222.179.155.21:1935/ch1.m3u8?zzhongqd"
-   ]
-  },
-  "音乐频道": {
-   "AMC音乐": [
-    "https://AMChls.wns.live/hls/stream.m3u8"
    ]
   },
   "历年春晚": {
@@ -184,13 +178,11 @@
    ]
   },
   "📺央视频道": {
-   "CCTV-1": [
-    "http://74.91.26.218:82/live/cctv1hd.m3u8"
-   ],
    "CCTV-3": [
     "http://74.91.26.218:82/live/cctv3hd.m3u8"
    ],
    "CCTV-5+": [
+    "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://120.76.248.139/live/bfgd/4200000246.m3u8"
    ],
    "CCTV-9": [
@@ -280,14 +272,15 @@
     "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8"
    ],
    "浙江新闻": [
+    "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?",
     "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8"
    ],
    "浙江教科": [
     "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
    ],
    "浙江经济": [
-    "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?",
-    "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8"
+    "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+    "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?"
    ],
    "浙江国际": [
     "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
@@ -524,9 +517,6 @@
     "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd",
     "http://live1.gatv.com.cn:85/live/GGPD.m3u8"
    ],
-   "旺苍新闻综合": [
-    "http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
-   ],
    "松潘新闻综合": [
     "http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd",
     "http://live.spccmc.com:90/live/spxwzh.m3u8"
@@ -534,11 +524,15 @@
    "沐川综合": [
     "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd"
    ],
+   "泸县新闻综合": [
+    "https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8"
+   ],
    "荥经综合": [
     "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8"
    ],
    "金川新闻综合": [
-    "http://139.203.180.9:90/live/zhxw.m3u8"
+    "http://139.203.180.9:90/live/zhxw.m3u8",
+    "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd"
    ],
    "雅安新闻综合": [
     "https://play.yunxya.com/channellive/xinwen.m3u8"
@@ -550,7 +544,7 @@
   "☘️福建频道": {
    "云霄综合": [
     "http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian",
-    "https://live.zzyxxw.com:2443/live/xwzh.m3u8"
+    "http://live.zzyxxw.com:85/live/xwzh.m3u8"
    ],
    "福州生活": [
     "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8"
@@ -610,8 +604,17 @@
    "甘肃都市": [
     "https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8"
    ],
-   "白银综合": [
-    "http://play.kankanlive.com/live/1720408089419110.m3u8"
+   "嘉峪关综合": [
+    "http://play.kankanlive.com/live/1720583434627241.m3u8"
+   ],
+   "天祝综合": [
+    "https://play.kankanlive.com/live/1656487214793905.m3u8"
+   ],
+   "张掖新闻综合": [
+    "https://play.kankanlive.com/live/1720583434627241.m3u8"
+   ],
+   "西峰综合": [
+    "https://play.kankanlive.com/live/1683944827526991.m3u8"
    ]
   },
   "☘️山西频道": {
@@ -665,11 +668,6 @@
     "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8"
    ]
   },
-  "🎬电影频道": {
-   "经典电影": [
-    "https://goodiptv.club/douyu/6091425"
-   ]
-  },
   "🪁动画频道": {
    "七龙珠": [
     "https://live.ottiptv.cc/huya/11601966",
@@ -682,13 +680,23 @@
    ]
   },
   "🏛经典剧场": {
+   "鹿鼎记": [
+    "https://live.ottiptv.cc/yy/28265277"
+   ],
    "水浒传": [
-    "http://live.ottiptv.cc/huya/26355860"
+    "http://live.ottiptv.cc/huya/26355860",
+    "https://live.ottiptv.cc/yy/1353873252"
    ]
   },
   "未分组": {
+   "Anhui TV (1080p)": [
+    "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8"
+   ],
    "BRTV Kaku Childrens Channel (1080p)": [
     "http://221.120.140.115:8000/play/a01f"
+   ],
+   "CCTV-1": [
+    "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8"
    ],
    "CCTV-4 Europe": [
     "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8"
@@ -719,14 +727,17 @@
    "Chuxiong News Channel [Not 24/7]": [
     "http://hwapi.yntv.net/ew265l/848y54.m3u8"
    ],
-   "CND Film Middle School Channel": [
-    "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8"
-   ],
    "Dongguan Comprehensive News Channel": [
     "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8"
    ],
+   "Dragon TV International": [
+    "https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8"
+   ],
    "Guizhou TV (2160p)": [
     "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8"
+   ],
+   "Hebei TV (540p)": [
+    "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8"
    ],
    "Hunan Economy Channel": [
     "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8"
@@ -737,8 +748,8 @@
    "Jiangsu Public & News Channel": [
     "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8"
    ],
-   "Jingmen Comprehensive News Channel": [
-    "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036"
+   "Kangba TV": [
+    "http://110.185.237.164:8888/hls/30/index.m3u8"
    ],
    "Nei Monggol TV 2 Mongolian Culture Channel (1080i) [Not 24/7]": [
     "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8"
@@ -772,20 +783,8 @@
    "Zhejiang TV International": [
     "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8"
    ],
-   "上虞1新闻综合 (720p) [Not 24/7]": [
-    "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8"
-   ],
-   "上虞3新商都 (720p) [Not 24/7]": [
-    "https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8"
-   ],
-   "上虞經濟文化 (720p) [Not 24/7]": [
-    "https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8"
-   ],
-   "嵊州综合 (720p) [Not 24/7]": [
-    "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8"
-   ],
-   "新昌休闲影视 (1080p) [Not 24/7]": [
-    "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8"
+   "江津新闻综合 (480p)": [
+    "http://222.179.155.21:1935/ch1.m3u8"
    ],
    "江津经济生活 (480p)": [
     "http://222.179.155.21:1935/ch0.m3u8"
@@ -802,17 +801,14 @@
    "荣昌综合 (404p) [Not 24/7]": [
     "http://183.64.181.25:40023/rongchang01.m3u8"
    ],
-   "萧山新闻综合 (720p) [Not 24/7]": [
-    "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8"
+   "Chaozhou Comprehensive Channel": [
+    "http://27.41.251.17:1080/hls/503/index.m3u8"
    ],
-   "餘姚姚江文化 (576p) [Not 24/7]": [
-    "https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8"
+   "CHC Home Theater": [
+    "http://27.41.251.17:1080/hls/525/index.m3u8"
    ],
    "CHC Action": [
     "http://27.41.251.17:1080/hls/523/index.m3u8"
-   ],
-   "Global Travel Channel": [
-    "http://120.76.248.139/live/bfgd/4200000147.m3u8"
    ]
   }
  }
